@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>铲土君 ShovelBuddy · 治愈系时光与习惯伴侣</title>
+  <style>
+    :root {
+      --bg: #FAF6ED;
+      --card: #FFFDF8;
+      --ink: #3E3328;
+      --muted: #7A6B5D;
+      --accent: #5D8B68;
+      --warm: #D9A05B;
+      --border: #E8DEC8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+    header {
+      text-align: center;
+      padding: 36px 24px;
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 26px;
+      box-shadow: 0 8px 24px rgba(90, 72, 50, 0.06);
+    }
+    .badge {
+      display: inline-block;
+      background: #EEF5EF;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 8px 0 6px; font-size: 32px; letter-spacing: 0.5px; }
+    .subtitle { color: var(--muted); font-size: 15px; margin: 0 auto 22px; max-width: 540px; }
+    .lang-tabs { display: flex; justify-content: center; gap: 10px; margin-bottom: 24px; }
+    .lang-btn {
+      border: 1.5px solid var(--border);
+      background: var(--card);
+      color: var(--ink);
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .links { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      text-decoration: none;
+      padding: 11px 22px;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 14px;
+      border: 1.5px solid var(--border);
+      color: var(--ink);
+      background: #F6EFE0;
+    }
+    .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 24px; }
+    .card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 16px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .hidden { display: none; }
+    footer { text-align: center; margin-top: 38px; color: var(--muted); font-size: 13px; }
+    footer a { color: var(--accent); text-decoration: none; margin: 0 8px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="lang-tabs">
+      <button class="lang-btn active" onclick="setLang('zh')">简体中文</button>
+      <button class="lang-btn" onclick="setLang('en')">English</button>
+      <button class="lang-btn" onclick="setLang('ja')">日本語</button>
+    </div>
+
+    <div data-lang="zh">
+      <header>
+        <div class="badge">🌿 水彩绘本风 · 时光与习惯伴侣</div>
+        <h1>铲土君</h1>
+        <p class="subtitle">「汝已半截入土，犹争高下乎？」每 4 秒钟，可爱的动物小伙伴都会温柔地铲下一勺时光之土。每一次早睡、喝水与运动，它都会跑过来帮你把土挖走。</p>
+        <div class="links">
+          <a class="btn primary" href="support.html">技术支持 & 常见问题</a>
+          <a class="btn" href="privacy.html">隐私政策</a>
+        </div>
+      </header>
+      <div class="grid">
+        <div class="card"><h3>⏳ 真实时光节拍</h3><p>以 80 年人生为尺，每 4 秒 1 铲，直观感受每一刻被珍视的时光。</p></div>
+        <div class="card"><h3>🦫 5 只高精水彩萌宠</h3><p>土拨鼠、柴犬、鼹鼠、布偶猫、垂耳兔陪伴打卡，好习惯挖土减龄，放纵时戴上安全帽拼命铲土提醒你。</p></div>
+        <div class="card"><h3>🌦️ 实时昼夜与 6 大场景</h3><p>草坡、樱花雨、橘子海日落、萤火星夜、烟雨微凉与初雪冬原，随时间自动流转。</p></div>
+        <div class="card"><h3>📱 桌面小组件 & 灵动岛</h3><p>把时光小伙伴放在锁屏、桌面和灵动岛，随时记录元气习惯。</p></div>
+      </div>
+    </div>
+
+    <div data-lang="en" class="hidden">
+      <header>
+        <div class="badge">🌿 Watercolor Storybook · Time & Habit Companion</div>
+        <h1>ShovelBuddy</h1>
+        <p class="subtitle">Every 4 seconds, your adorable animal companion gently shovels a scoop of time. Every healthy habit makes it rush over to dig dirt away—turning mindfulness into a warm daily ritual.</p>
+        <div class="links">
+          <a class="btn primary" href="support.html?lang=en">Support & FAQ</a>
+          <a class="btn" href="privacy.html?lang=en">Privacy Policy</a>
+        </div>
+      </header>
+      <div class="grid">
+        <div class="card"><h3>⏳ Real-Time Life Rhythm</h3><p>1 scoop every 4 seconds across an 80-year horizon—making every day gently tangible.</p></div>
+        <div class="card"><h3>🦫 5 Hand-Painted Pets</h3><p>Marmot, Shiba, Mole, Ragdoll Cat, and Lop Rabbit cheer for healthy habits and playfully warn you during indulgences.</p></div>
+        <div class="card"><h3>🌦️ Dynamic Weather & Day/Night</h3><p>Auto real-time sky plus Sakura, Sunset, Firefly Night, Rainy Mist, and Snowy Winter scenes.</p></div>
+        <div class="card"><h3>📱 Widgets & Dynamic Island</h3><p>Keep your companion right on your Home Screen and Live Activity.</p></div>
+      </div>
+    </div>
+
+    <div data-lang="ja" class="hidden">
+      <header>
+        <div class="badge">🌿 水彩絵本スタイル・時間と習慣のパートナー</div>
+        <h1>シャベルくん</h1>
+        <p class="subtitle">4秒ごとに可愛い動物パートナーが時間の土をひとすくい。早寝や運動などの良い習慣を記録すると、駆け寄って土を掘り出してくれます。</p>
+        <div class="links">
+          <a class="btn primary" href="support.html?lang=ja">サポート・FAQ</a>
+          <a class="btn" href="privacy.html?lang=ja">プライバシーポリシー</a>
+        </div>
+      </header>
+      <div class="grid">
+        <div class="card"><h3>⏳ リアルな人生リズム</h3><p>80年を基準に4秒で1すくい。何気ない一日をやさしく可視化します。</p></div>
+        <div class="card"><h3>🦫 5匹の水彩パートナー</h3><p>マーモット、柴犬、モグラ、ラグドール、垂れ耳ウサギが毎日の習慣を応援。</p></div>
+        <div class="card"><h3>🌦️ 昼夜連動＆6つの風景</h3><p>草原・桜吹雪・夕焼け・蛍の夜・霧雨・初雪の冬原を楽しめます。</p></div>
+        <div class="card"><h3>📱 ウィジェット＆ライブアクティビティ</h3><p>ホーム画面やDynamic Islandからいつでも相棒を見守れます。</p></div>
+      </div>
+    </div>
+
+    <footer>
+      © 2026 Yongjian Cao · 铲土君 (ShovelBuddy) ·
+      <a href="privacy.html">Privacy</a> ·
+      <a href="support.html">Support</a>
+    </footer>
+  </div>
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('[data-lang]').forEach(el => {
+        el.classList.toggle('hidden', el.getAttribute('data-lang') !== lang);
+      });
+      document.querySelectorAll('.lang-btn').forEach((btn, idx) => {
+        btn.classList.toggle('active', ['zh','en','ja'][idx] === lang);
+      });
+    }
+    const q = new URLSearchParams(location.search).get('lang');
+    if (['zh','en','ja'].includes(q)) setLang(q);
+  </script>
+</body>
+</html>
